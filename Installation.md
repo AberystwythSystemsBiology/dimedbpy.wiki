@@ -15,4 +15,14 @@ Once that has completed, install dimedbpy using pip by using the following comma
 pip install dimedbpy
 ```
 
+## So you think you're tough enough: Installation from the repository
+
+It's possible to clone the latest development version of dimedbpy from GitHub, and install it manually from there. This version may not be 100% stable, but will include new features that have yet to be released.
+
+```
+git clone https://www.github.com/KeironO/dimedbpy
+cd dimedbpy
+python setup.py install
+```
+
 Once this process has completed, you should now be able to use dimedbpy freely.
