@@ -8,6 +8,8 @@ metabolite = Metabolite.from_inchikey("DOUMFZQKYFQNTF-WUTVXBCWSA-N")
 
 ## Attributes
 
+* **name:** 
+
 ## Dictionary interface
 
 For ease of access, ```Metabolite``` contains a  ```_record``` property which represents a Python dictionary that contains all of the data about the Metabolite. Moreover, the ```to_dict()``` class method returns a simplified dictionary representation of the aforementioned data. Through this method it is also possible to list the desired properties to obtain, for example:
