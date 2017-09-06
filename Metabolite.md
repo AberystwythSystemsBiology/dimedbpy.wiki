@@ -8,14 +8,37 @@ metabolite = Metabolite.from_inchikey("DOUMFZQKYFQNTF-WUTVXBCWSA-N")
 
 ## Attributes
 
-* **name**: 
-* **synonyms**:
-* **systematic_name**:
-* **smiles**:
-* **molecular_formula**:
-* **inchi**:
-* **clogP**:
-* **polar_surface_area**:
+* **name**
+* **synonyms**
+* **systematic_name**
+* **smiles**
+* **molecular_formula**
+* **inchi**
+* **clogP**
+* **polar_surface_area**
+* **secondary_amines**
+* **ether_oxygens**
+* **rings**
+* **hydrogen_bond_acceptors**
+* **hydrogen_bond_donors**
+* **aromatic_rings**
+* **formal_charge**
+* **mr_values**
+* **fraction_sp3_carbon**
+* **carboxylc_acids**
+* **molecular_weight**
+* **rotatable_bonds**
+* **chebi**
+* **hmdb**
+* **pubchem**
+* **kegg**
+* **cas**
+* **wikidata**
+* **biocyc**
+* **chemspider**
+* **kegg_pathways**
+* **smpdb_pathways**
+* **biocyc_pathways**
 
 ## Dictionary interface
 
