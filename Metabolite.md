@@ -6,6 +6,15 @@ from dimedbpy import Metabolite
 metabolite = Metabolite.from_inchikey("DOUMFZQKYFQNTF-WUTVXBCWSA-N")
 ```
 
+## Attributes
+
 ## Dictionary interface
 
-For ease of access, ```Metabolite``` contains a  ```_record``` property which represents a Python dictionary that contains all of the data about the Metabolite. Moreover
+For ease of access, ```Metabolite``` contains a  ```_record``` property which represents a Python dictionary that contains all of the data about the Metabolite. Moreover, the ```to_dict()``` class method returns a simplified dictionary representation of the aforementioned data. Through this method it is also possible to list the desired properties to obtain, for example:
+
+```python
+from dimedbpy import Metabolite
+
+metabolite = Metabolite.from_inchikey("DOUMFZQKYFQNTF-WUTVXBCWSA-N")
+metabolite.to_dict(properties=["Name", "Synonyms", "Molecular Formula"])
+```
