@@ -1,1 +1,1 @@
-As noted previously, both the ```get_metabolites()```
+As noted previously, both the ```get_metabolites()``` and ```mass_search()``` methods returns a list of ```Metabolite``` objects.
