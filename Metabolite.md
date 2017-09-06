@@ -13,6 +13,9 @@ metabolite = Metabolite.from_inchikey("DOUMFZQKYFQNTF-WUTVXBCWSA-N")
 * **systematic_name**:
 * **smiles**:
 * **molecular_formula**:
+* **inchi**:
+* **clogP**:
+* **polar_surface_area**:
 
 ## Dictionary interface
 
