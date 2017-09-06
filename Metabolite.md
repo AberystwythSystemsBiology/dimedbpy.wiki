@@ -8,7 +8,9 @@ metabolite = Metabolite.from_inchikey("DOUMFZQKYFQNTF-WUTVXBCWSA-N")
 
 ## Attributes
 
-* **name:** 
+* **name**: 
+* **synonyms**:
+* **systematic_name**
 
 ## Dictionary interface
 
