@@ -11,11 +11,9 @@ for metabolite in metabolites:
 
 The query is dealt with entirely through DIMEdb, allowing for full programmitc access to all available data.
 
-## Features
-
 ## Links
-
-## User guide
+* [DIMEdb](http://dimedb.ibers.aber.ac.uk)
+* [DIMEdb Documentation](http://dimedb.ibers.aber.ac.uk/help/)
 
 ## License
 
